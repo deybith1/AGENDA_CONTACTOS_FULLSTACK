@@ -4,3 +4,4 @@
 .danger-text:hover{color:#991b1b;text-decoration:underline}
 .topbar nav a:hover,.link-button:hover{opacity:.8}
 .contact:hover{box-shadow:0 10px 24px #182b4d14}
+input,textarea,button,.button,.contact{transition:all .2s ease}
