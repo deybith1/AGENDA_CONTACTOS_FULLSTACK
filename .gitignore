@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+backend/api/uploads/usuarios/*
+backend/api/uploads/contactos/*
+!backend/api/uploads/usuarios/.gitkeep
+!backend/api/uploads/contactos/.gitkeep
