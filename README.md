@@ -19,3 +19,8 @@ Consulta las instrucciones paso a paso en la conversaciÃ³n antes de publicar. No
 
 ## Colaboradores
 - Alejandra Guadalupe Morales Coutiño (@ale2606)
+
+## Instalación y ejecución
+1. Clonar el repositorio.
+2. Instalar dependencias del proyecto.
+3. Ejecutar el entorno local.
