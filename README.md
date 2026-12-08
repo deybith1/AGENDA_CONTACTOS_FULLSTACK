@@ -16,3 +16,6 @@ Node.js, npm, PHP 7.4+/8+, MySQL/MariaDB y Git.
 5. En `frontend/`, ejecuta `npm install` y `npm run dev`.
 
 Consulta las instrucciones paso a paso en la conversación antes de publicar. No subas contraseñas reales al repositorio.
+
+## Colaboradores
+- Alejandra Guadalupe Morales Couti�o (@ale2606)
